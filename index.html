@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan & Bekal Menyambut Idul Adha</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Playfair+Display:wght@600;800&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #064e3b; /* Deep Emerald Green */
+            --secondary: #d97706; /* Rich Gold */
+            --light-bg: #fdfbf7; /* Warm Off-White */
+            --text-dark: #1e293b;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #e5e5e5;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 20px 0;
+        }
+
+        /* Canvas / Poster Background */
+        .poster-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: var(--light-bg);
+            background-image: 
+                linear-gradient(rgba(253, 251, 247, 0.95), rgba(253, 251, 247, 0.95)),
+                url('https://www.transparenttextures.com/patterns/arabesque.png');
+            box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+            border-radius: 0;
+            overflow: hidden;
+            border-top: 15px solid var(--primary);
+            border-bottom: 15px solid var(--secondary);
+        }
+
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        
+        .arabic {
+            font-family: 'Amiri', serif;
+            font-size: 1.8rem;
+            color: var(--primary);
+            direction: rtl;
+            line-height: 1.8;
+            margin: 15px 0;
+            text-align: right;
+            font-weight: bold;
+        }
+
+        .translation {
+            font-size: 0.95rem;
+            color: #475569;
+            font-style: italic;
+            border-left: 3px solid var(--secondary);
+            padding-left: 15px;
+            margin-bottom: 20px;
+        }
+
+        .section-box {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            position: relative;
+        }
+
+        .section-title {
+            background: var(--primary);
+            color: white;
+            display: inline-block;
+            padding: 8px 25px;
+            border-radius: 30px;
+            font-size: 1.2rem;
+            margin-top: -40px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(6, 78, 59, 0.3);
+        }
+
+        .bullet-list li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 10px;
+        }
+        .bullet-list li::before {
+            content: '\f00c';
+            font-family: 'Font Awesome 5 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: var(--secondary);
+        }
+
+        .animal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .animal-card {
+            background: #f8fafc;
+            border: 2px dashed #cbd5e1;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .animal-icon {
+            font-size: 3rem;
+            color: var(--secondary);
+            margin-bottom: 10px;
+        }
+
+        .footer-bar {
+            background: var(--primary);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media print {
+            body { background: white; padding: 0; }
+            .poster-container { box-shadow: none; border: none; max-width: 100%; }
+            .section-box { break-inside: avoid; border-color: #cbd5e1; }
+            .print-btn { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="text-center mb-6 print-btn">
+        <button onclick="window.print()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition transform hover:scale-105">
+            <i class="fas fa-print mr-2"></i> Cetak Poster (A4)
+        </button>
+    </div>
+
+    <div class="poster-container pb-10">
+        
+        <header class="text-center pt-16 pb-12 px-6 relative">
+            <div class="absolute top-0 left-0 w-32 h-32 opacity-10 bg-[url('https://cdn-icons-png.flaticon.com/512/8113/8113066.png')] bg-cover"></div>
+            <div class="absolute top-0 right-0 w-32 h-32 opacity-10 bg-[url('https://cdn-icons-png.flaticon.com/512/8113/8113066.png')] bg-cover"></div>
+            
+            <p class="text-secondary font-bold tracking-widest uppercase text-sm mb-2">Panduan Lengkap & Fiqh</p>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-primary mb-4 leading-tight">BEKAL-BEKAL MENYAMBUT <br> IDUL ADHA</h1>
+            <p class="text-gray-600 max-w-2xl mx-auto">Satu risalah ringkas merangkumi Keutamaan Zulhijjah, Sunnah-Sunnah, dan Fiqh Ibadah Qurban (Udhiyah) berdasarkan Al-Quran & As-Sunnah yang sahih.</p>
+        </header>
+
+        <div class="px-6 md:px-12">
+            
+            <div class="section-box mt-4">
+                <h2 class="section-title"><i class="fas fa-star mr-2"></i>1. Keutamaan 10 Hari Awal Zulhijjah</h2>
+                <p class="mb-2">Bulan Zulhijjah adalah salah satu daripada <strong>Bulan-Bulan Haram</strong> (suci). 10 hari terawalnya adalah hari-hari yang paling dicintai oleh Allah SWT mengatasi hari-hari lain di dunia.</p>
+                
+                <div class="arabic">مَا مِنْ أَيَّامٍ الْعَمَلُ الصَّالِحُ فِيهَا أَحَبُّ إِلَى اللَّهِ مِنْ هَذِهِ الْأَيَّامِ</div>
+                <p class="translation">"Tiada hari-hari yang amalan soleh padanya lebih disukai Allah melainkan pada hari-hari ini (10 hari terawal Zulhijjah)..." <br><strong>(HR. Al-Bukhari no. 969)</strong></p>
+            </div>
+
+            <div class="section-box">
+                <h2 class="section-title"><i class="fas fa-sun mr-2"></i>2. Sunnah-Sunnah Sepanjang Zulhijjah</h2>
+                <ul class="bullet-list">
+                    <li><strong>Memperbanyakkan Amal Soleh:</strong> Seperti solat sunat, sedekah, dan membaca Al-Quran.</li>
+                    <li><strong>Memperbanyakkan Takbir, Tahlil & Tahmid:</strong> Dianjurkan melaungkan takbir secara <em>Mutlaq</em> (bermula 1 Zulhijjah) dan <em>Muqayyad</em> (selepas solat fardu bermula Subuh hari Arafah hingga Asar 13 Zulhijjah).</li>
+                    <li><strong>Puasa Hari Arafah (9 Zulhijjah):</strong> Disunatkan bagi mereka yang tidak mengerjakan haji.
+                        <div class="arabic mt-2">يُكَفِّرُ السَّنَةَ الْمَاضِيَةَ وَالْبَاقِيَةَ</div>
+                        <p class="translation text-sm">"Puasa hari Arafah, aku berharap kepada Allah agar ia menghapuskan dosa setahun yang lalu dan tahun selepasnya." <strong>(HR. Muslim)</strong></p>
+                    </li>
+                    <li><strong>Bertaubat Nasuha:</strong> Meninggalkan segala maksiat agar pahala ibadah diterima.</li>
+                </ul>
+            </div>
+
+            <div class="section-box">
+                <h2 class="section-title"><i class="fas fa-hand-paper mr-2"></i>3. Larangan Khusus (Bagi Yang Berkorban)</h2>
+                <p>Bagi sesiapa yang telah berniat untuk melakukan ibadah Qurban, <strong>disunatkan menahan diri daripada memotong kuku, rambut, dan bulu di badan</strong> bermula dari tenggelam matahari hari terakhir bulan Zulkaedah (1 Zulhijjah) sehinggalah haiwan qurbannya disembelih.</p>
+                <div class="arabic">مَنْ كَانَ لَهُ ذِبْحٌ يَذْبَحُهُ فَإِذَا أُهِلَّ هِلَالُ ذِي الْحِجَّةِ فَلَا يَأْخُذَنَّ مِنْ شَعْرِهِ وَلَا مِنْ أَظْفَارِهِ شَيْئًا</div>
+                <p class="translation">"Sesiapa yang mempunyai haiwan sembelihan untuk dikorbankan, maka apabila nampak anak bulan Zulhijjah, janganlah dia memotong sedikit pun daripada rambut/bulunya dan kukunya." <br><strong>(HR. Muslim no. 1977 dari Ummu Salamah)</strong></p>
+            </div>
+
+            <div class="section-box">
+                <h2 class="section-title"><i class="fas fa-balance-scale mr-2"></i>4. Fiqh Ibadah Qurban (Udhiyah)</h2>
+                <p class="mb-4"><strong>Hukum:</strong> Majoriti ulama (Jumhur) menyatakan ia adalah <strong>Sunnah Muakkadah</strong> (sangat dituntut) bagi yang berkemampuan, dan makruh ditinggalkan jika mampu.</p>
+                
+                <h3 class="font-bold text-lg text-primary mb-3 border-b pb-2">A. Syarat Kecacatan (Haiwan Tidak Sah)</h3>
+                <p>Haiwan qurban mestilah sihat dan sempurna. Nabi SAW menetapkan 4 kecacatan yang menyebabkan haiwan <strong>TIDAK SAH</strong> dijadikan qurban:</p>
+                <div class="arabic">أَرْبَعٌ لَا تَجُوزُ فِي الضَّحَايَا: الْعَوْرَاءُ بَيِّنٌ عَوَرُهَا، وَالْمَرِيضَةُ بَيِّنٌ مَرَضُهَا، وَالْعَرْجَاءُ بَيِّنٌ ظَلْعُهَا، وَالْكَسِيرَةُ الَّتِي لَا تُنْقِي</div>
+                <p class="translation">"Empat kecacatan yang tidak sah pada haiwan qurban: (1) Buta sebelah mata yang jelas, (2) Sakit yang jelas, (3) Tempang yang jelas kepincangannya, dan (4) Sangat kurus hingga tiada sumsum tulang." <strong>(HR. Abu Daud, Al-Tirmidzi)</strong></p>
+
+                <h3 class="font-bold text-lg text-primary mb-3 mt-6 border-b pb-2">B. Ketentuan Jenis Haiwan & Umur</h3>
+                <div class="animal-grid">
+                    <div class="animal-card">
+                        <div class="animal-icon">🐫</div>
+                        <h4 class="font-bold text-lg">Unta (Ibil)</h4>
+                        <p class="text-sm text-gray-600">Berusia genap <strong>5 tahun</strong>. Boleh dikongsi sehingga <strong>7 orang</strong> (atau 10 orang mengikut sesetengah riwayat).</p>
+                    </div>
+                    <div class="animal-card">
+                        <div class="animal-icon">🐄</div>
+                        <h4 class="font-bold text-lg">Lembu (Baqar)</h4>
+                        <p class="text-sm text-gray-600">Berusia genap <strong>2 tahun</strong>. Boleh dikongsi oleh <strong>7 orang</strong>.</p>
+                    </div>
+                    <div class="animal-card">
+                        <div class="animal-icon">🐐</div>
+                        <h4 class="font-bold text-lg">Kambing (Ma'iz)</h4>
+                        <p class="text-sm text-gray-600">Berusia genap <strong>1 tahun</strong> (atau 2 tahun). Sah untuk <strong>1 orang</strong> dan ahli keluarganya.</p>
+                    </div>
+                    <div class="animal-card">
+                        <div class="animal-icon">🐑</div>
+                        <h4 class="font-bold text-lg">Biri-Biri (Dha'n)</h4>
+                        <p class="text-sm text-gray-600">Berusia genap <strong>6 bulan</strong> (Jaza'ah). Sah untuk <strong>1 orang</strong> dan ahli keluarganya.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-box">
+                <h2 class="section-title"><i class="fas fa-clock mr-2"></i>5. Waktu & Adab Penyembelihan</h2>
+                
+                <div class="bg-amber-50 border-l-4 border-secondary p-4 mb-4">
+                    <h3 class="font-bold text-secondary"><i class="fas fa-exclamation-triangle mr-1"></i> Waktu Sah Sembelihan:</h3>
+                    <p class="text-sm text-gray-700">Bermula <strong>selepas selesai Solat Sunat Aidiladha dan Khutbah</strong> (10 Zulhijjah), sehinggalah <strong>tenggelam matahari pada hari ke-13 Zulhijjah</strong> (akhir hari Tasyrik). Sembelihan sebelum solat Ied hanyalah daging biasa, bukan qurban.</p>
+                </div>
+
+                <h3 class="font-bold text-lg text-primary mb-2">Adab-Adab Ihsan Semasa Menyembelih:</h3>
+                <div class="arabic">إِنَّ اللَّهَ كَتَبَ الْإِحْسَانَ عَلَى كُلِّ شَيْءٍ... وَإِذَا ذَبَحْتُمْ فَأَحْسِنُوا الذَّبْحَ وَلْيُحِدَّ أَحَدُكُمْ شَفْرَتَهُ وَلْيُرِحْ ذَبِيحَتَهُ</div>
+                <p class="translation">"Sesungguhnya Allah mewajibkan ihsan pada setiap sesuatu... Jika kamu menyembelih, sembelihlah dengan baik. Hendaklah kamu menajamkan pisau dan merehatkan sembelihannya." <strong>(HR. Muslim no. 1955)</strong></p>
+                
+                <ul class="bullet-list mt-3">
+                    <li>Menajamkan pisau tetapi <strong>tidak mengasahnya di hadapan haiwan</strong> tersebut.</li>
+                    <li>Tidak menyembelih seekor haiwan sambil dilihat oleh haiwan yang lain.</li>
+                    <li>Membaringkan haiwan di atas lambung kirinya (memudahkan sembelihan dengan tangan kanan) dan menghadapkan sembelihan ke arah <strong>Kiblat</strong>.</li>
+                    <li>Membaca <em>"Bismillahi, Wallahu Akbar"</em>. Sunat ditambah: <em>"Allahumma minka wa laka, Allahumma taqabbal minni"</em>.</li>
+                    <li>Wajib putus dua urat utama: Halkum (saluran nafas) dan Mari' (saluran makanan).</li>
+                </ul>
+            </div>
+
+            <div class="section-box">
+                <h2 class="section-title"><i class="fas fa-hand-holding-heart mr-2"></i>6. Pembahagian Daging Qurban</h2>
+                <p>Ulama menggalakkan daging qurban dibahagikan kepada 3 bahagian (sebagai panduan sunat):</p>
+                <div class="flex flex-col md:flex-row gap-4 mt-4 text-center">
+                    <div class="flex-1 bg-green-50 p-4 rounded-lg border border-green-200">
+                        <h4 class="font-bold text-green-800 text-xl">1/3</h4>
+                        <p class="text-sm font-semibold">Dimakan Sendiri</p>
+                        <p class="text-xs text-gray-500 mt-1">Oleh pembuat qurban & keluarga.</p>
+                    </div>
+                    <div class="flex-1 bg-blue-50 p-4 rounded-lg border border-blue-200">
+                        <h4 class="font-bold text-blue-800 text-xl">1/3</h4>
+                        <p class="text-sm font-semibold">Dihadiahkan</p>
+                        <p class="text-xs text-gray-500 mt-1">Kepada jiran, sahabat walau kaya.</p>
+                    </div>
+                    <div class="flex-1 bg-orange-50 p-4 rounded-lg border border-orange-200">
+                        <h4 class="font-bold text-orange-800 text-xl">1/3</h4>
+                        <p class="text-sm font-semibold">Disedekahkan</p>
+                        <p class="text-xs text-gray-500 mt-1">Kepada fakir dan miskin.</p>
+                    </div>
+                </div>
+                <p class="text-sm text-red-600 font-bold mt-4 text-center">
+                    *HARAM menjual sebarang bahagian qurban (termasuk kulit) atau menjadikannya sebagai upah kepada penyembelih.
+                </p>
+            </div>
+
+        </div>
+
+        <footer class="footer-bar">
+            <h3 class="text-lg font-bold tracking-wide">Disediakan oleh Unit Hal Ehwal Islam, Hospital Banting</h3>
+            <p class="text-sm text-green-100 mt-1 opacity-90">Rujukan Utama: "Bekal-Bekal Menyambut Idul Adha" Oleh: Abū Salmâ al-Atsarî</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
